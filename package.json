@@ -1,0 +1,26 @@
+{
+  "name": "flor-artesanal",
+  "version": "1.0.0",
+  "description": "Página web elegante para vender ramos y flores hechas a mano",
+  "main": "index.html",
+  "scripts": {
+    "serve": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "start": "python -m http.server 8000"
+  },
+  "keywords": [
+    "flores",
+    "ramos",
+    "artesanal",
+    "ecommerce",
+    "floristeria",
+    "web",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Flor Artesanal",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}

@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flor Artesanal - Ramos y Flores Hechas a Mano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-main">Flor Artesanal</span>
+                <span class="logo-sub">Ramos Únicos</span>
+            </div>
+            
+            <nav class="nav-desktop">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#proceso">Proceso</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars fa-2x"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="#inicio">Inicio</a>
+            <a href="#catalogo">Catálogo</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#proceso">Proceso</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Ramos y Flores <span class="gold-text">Hechas a Mano</span></h1>
+                <p>Cada flor es una obra de arte, creada con amor y dedicación para transformar tus momentos especiales en recuerdos eternos.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="scrollToSection('catalogo')">Ver Catálogo</button>
+                    <button class="btn-secondary" onclick="scrollToSection('contacto')">Pedir Personalizado</button>
+                </div>
+            </div>
+            <div class="hero-decoration">
+                <div class="flower-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+                        <circle cx="50" cy="50" r="8" fill="#D4AF37"/>
+                        <path d="M50 42 Q40 30, 30 35 Q35 40, 50 42" fill="#F4D06F" opacity="0.8"/>
+                        <path d="M50 42 Q60 30, 70 35 Q65 40, 50 42" fill="#F4D06F" opacity="0.8"/>
+                        <path d="M50 58 Q40 70, 30 65 Q35 60, 50 58" fill="#F4D06F" opacity="0.8"/>
+                        <path d="M50 58 Q60 70, 70 65 Q65 60, 50 58" fill="#F4D06F" opacity="0.8"/>
+                        <path d="M42 50 Q30 40, 35 30 Q40 35, 42 50" fill="#F4D06F" opacity="0.8"/>
+                        <path d="M58 50 Q70 40, 65 30 Q60 35, 58 50" fill="#F4D06F" opacity="0.8"/>
+                        <path d="M42 50 Q30 60, 35 70 Q40 65, 42 50" fill="#F4D06F" opacity="0.8"/>
+                        <path d="M58 50 Q70 60, 65 70 Q60 65, 58 50" fill="#F4D06F" opacity="0.8"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured" id="catalogo">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestras <span class="gold-text">Creaciones</span></h2>
+                <div class="gold-line"></div>
+                <p>Ramos únicos diseñados con flores frescas y un toque artesanal que los hace inolvidables</p>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card" data-product-id="1">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1561883968-fe5e9bd8c6d6?w=400" alt="Ramo Elegante">
+                        <div class="product-overlay">
+                            <button class="product-btn view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Ramo Elegante</h3>
+                        <p>Ramo clásico con rosas y lirios, perfecto para cualquier ocasión especial</p>
+                        <span class="product-price">$89.99</span>
+                        <button class="add-to-cart-btn" data-product-id="1">
+                            <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product-id="2">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1558618667-f6749cd5c3a4?w=400" alt="Ramo Romántico">
+                        <div class="product-overlay">
+                            <button class="product-btn view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Ramo Romántico</h3>
+                        <p>Combinación perfecta de tulipanes y claveles para expresar tu amor</p>
+                        <span class="product-price">$124.99</span>
+                        <button class="add-to-cart-btn" data-product-id="2">
+                            <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product-id="3">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400" alt="Ramo Exótico">
+                        <div class="product-overlay">
+                            <button class="product-btn view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Ramo Exótico</h3>
+                        <p>Flores tropicales únicas que transportan a lugares lejanos y paradisíacos</p>
+                        <span class="product-price">$149.99</span>
+                        <button class="add-to-cart-btn" data-product-id="3">
+                            <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product-id="4">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1563241161-12e972549b6c?w=400" alt="Centro de Mesa">
+                        <div class="product-overlay">
+                            <button class="product-btn view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Centro de Mesa</h3>
+                        <p>Arreglo floral elegante para decorar tus eventos especiales</p>
+                        <span class="product-price">$199.99</span>
+                        <button class="add-to-cart-btn" data-product-id="4">
+                            <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product-id="5">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1596498148823-2b8c8c0b1b3f?w=400" alt="Corona Floral">
+                        <div class="product-overlay">
+                            <button class="product-btn view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Corona Floral</h3>
+                        <p>Hermosa corona de flores frescas, ideal para bodas y eventos especiales</p>
+                        <span class="product-price">$179.99</span>
+                        <button class="add-to-cart-btn" data-product-id="5">
+                            <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product-id="6">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400" alt="Ramo Minimalista">
+                        <div class="product-overlay">
+                            <button class="product-btn view-details">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Ramo Minimalista</h3>
+                        <p>Diseño moderno y elegante con flores selectas y follaje delicado</p>
+                        <span class="product-price">$94.99</span>
+                        <button class="add-to-cart-btn" data-product-id="6">
+                            <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Catalog Section (Hidden by default) -->
+    <section class="full-catalog" id="fullCatalog" style="display: none;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Catálogo <span class="gold-text">Completo</span></h2>
+                <div class="gold-line"></div>
+                <p>Explora toda nuestra colección de ramos y arreglos florales artesanales</p>
+            </div>
+
+            <!-- Search and Filters -->
+            <div class="catalog-controls">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Buscar productos...">
+                    <button class="clear-search" id="clearSearch">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all">Todos</button>
+                    <button class="filter-btn" data-category="ramos">Ramos</button>
+                    <button class="filter-btn" data-category="centros">Centros de Mesa</button>
+                    <button class="filter-btn" data-category="coronas">Coronas</button>
+                    <button class="filter-btn" data-category="arreglos">Arreglos Especiales</button>
+                </div>
+            </div>
+
+            <!-- All Products Grid -->
+            <div class="all-products-grid" id="allProductsGrid">
+                <!-- Products will be dynamically loaded here -->
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-container">
+                <button class="load-more-btn" id="loadMoreBtn">Cargar Más Productos</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Detail Modal -->
+    <div class="product-modal" id="productModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="modal-product">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="">
+                </div>
+                
+                <div class="modal-info">
+                    <span class="modal-category" id="modalCategory"></span>
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalDescription"></p>
+                    <div class="modal-price">
+                        <span id="modalPrice"></span>
+                    </div>
+                    
+                    <div class="modal-features">
+                        <h3>Características</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Flores frescas seleccionadas a mano</li>
+                            <li><i class="fas fa-check"></i> Diseño exclusivo y único</li>
+                            <li><i class="fas fa-check"></i> Empaque de lujo incluido</li>
+                            <li><i class="fas fa-check"></i> Certificado de autenticidad</li>
+                            <li><i class="fas fa-check"></i> Entrega el mismo día (disponible)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <div class="quantity-selector">
+                            <button class="quantity-btn minus" id="quantityMinus">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <input type="number" id="quantityInput" value="1" min="1" max="10">
+                            <button class="quantity-btn plus" id="quantityPlus">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                        
+                        <button class="add-to-cart-modal-btn" id="addToCartModal">
+                            <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Mi Carrito</h3>
+            <button class="cart-close" id="cartClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be dynamically loaded here -->
+        </div>
+        
+        <div class="cart-empty" id="cartEmpty" style="display: none;">
+            <i class="fas fa-shopping-basket fa-3x"></i>
+            <p>Tu carrito está vacío</p>
+        </div>
+        
+        <div class="cart-summary" id="cartSummary">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="checkout-btn">Proceder al Checkout</button>
+        </div>
+    </div>
+
+    <!-- Cart Toggle Button -->
+    <button class="cart-toggle" id="cartToggle">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count" id="cartCount">0</span>
+    </button>
+
+    <!-- About Us -->
+    <section class="about" id="nosotros">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Sobre <span class="gold-text">Flor Artesanal</span></h2>
+                    <p>Somos un taller familiar con más de 15 años de experiencia creando ramos y arreglos florales únicos. Cada flor es seleccionada con cuidado y cada diseño es creado con pasión y dedicación.</p>
+                    <p>Nuestra misión es transformar tus momentos especiales en recuerdos eternos a través del arte floral, combinando técnicas tradicionales con diseños modernos.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Años de Experiencia</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5000+</span>
+                            <span class="stat-label">Ramos Creados</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Hechos a Mano</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1605462863863-10d9e47e15ee?w=600" alt="Nuestro Taller">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="process" id="proceso">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestro <span class="gold-text">Proceso</span></h2>
+                <div class="gold-line"></div>
+                <p>Cada ramo es creado con atención al detalle y cuidado artesanal</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <h3>Selección de Flores</h3>
+                    <p>Elegimos las flores más frescas y hermosas del mercado, garantizando calidad y duración.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <h3>Diseño Personalizado</h3>
+                    <p> Creamos un diseño único según tus preferencias y la ocasión especial.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <h3>Creación Artesanal</h3>
+                    <p>Cada flor es colocada con cuidado y precisión, creando un arreglo armónico y elegante.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">04</div>
+                    <h3>Entrega Especial</h3>
+                    <p>Empacamos tu ramo con amor y lo entregamos directamente a tus manos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Contacta <span class="gold-text">Con Nosotros</span></h2>
+                    <p>¿Tienes un evento especial? Queremos ayudarte a hacerlo inolvidable con nuestras creaciones florales únicas.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp fa-lg"></i>
+                            <span>WhatsApp: +52 123 456 7890</span>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope fa-lg"></i>
+                            <span>email@florartesanal.com</span>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt fa-lg"></i>
+                            <span>Ciudad de México, CDMX</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Pide tu <span class="gold-text">Ramo Personalizado</span></h3>
+                    <form id="orderForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Tu Nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Tu Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Tu Teléfono" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Selecciona tipo de ramo</option>
+                                <option value="elegante">Ramo Elegante</option>
+                                <option value="romantico">Ramo Romántico</option>
+                                <option value="exotico">Ramo Exótico</option>
+                                <option value="centro">Centro de Mesa</option>
+                                <option value="corona">Corona Floral</option>
+                                <option value="personalizado">Personalizado</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Describe tu pedido especial..." rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Enviar Pedido</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-main">Flor Artesanal</span>
+                    <span class="logo-sub">Ramos Únicos</span>
+                </div>
+                <p>&copy; 2024 Flor Artesanal. Todos los derechos reservados. Hechos con amor y flores.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
